@@ -7,7 +7,7 @@ In graph theory, a node X dominates a node Y, if every path from the predefined 
 
 
 ### Discussion
-At first we have find the reachable nodes from the 0-th node, and store the result. Then, by taking each of the nodes , say u, we find reachable nodes after removing that node (u). Now, for u to dominate a node v (v can be the same node as u), u must be reachable from the 0-th node before its removal. And v must remain unvisited after its removal from the graph.
+At first we have find the reachable nodes from the 0-th node, and store the result. Then, by taking each of the nodes , say u, we find reachable nodes after removing that node (u). Now, for u to dominate a node v (v can be the same node as u), u must be reachable from the 0-th node before the removal of u. And v must become unreachable after the removal of u from the graph.
 
 ### Pseudocode (DFS)
 ```
