@@ -8,6 +8,6 @@ In the longest path, the ends must be two leaves. So, one of the end is the furt
 ```
 Run BFS from any node
 Find the furthest point from that node to find one end of the longest path
-Run BFS again from the farthest path to find the other end
+Run BFS again from the end found in the previous step to find the other end
 ```
 
