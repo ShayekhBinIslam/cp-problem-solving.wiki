@@ -7,6 +7,6 @@ At first we have find the reachable nodes from the 0-th node, and store the resu
 ### Pseudocode (DFS)
 ```
 Run DFS from the 0-th node to get initial reachability
-Run DFS again  from the 0-th node after virtually removing starting node to get final reability
+Run DFS again from the 0-th node after virtually removing starting node to get final reachability
 Compare two reachability-results
 ```
