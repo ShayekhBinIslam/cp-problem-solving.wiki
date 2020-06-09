@@ -3,7 +3,7 @@ A Telephone Line Company is establishing a new telephone cable network. They are
 
 
 ### Discussion
-Here, one node becomes critical for connectivity, so this is an articulation problem. This can be solved using a modified version of DFS. We can store the ancestor-descendant relationship of the DFS spanning tree by the order of visit. We also have to store the lowest point of visit from the DFS spanning subtree of each vertex. Then, we can find the critical nodes by comparing the back-edges information from the pair of information stored for each vertex.
+Here, one node becomes critical for connectivity, so this is an articulation problem. This can be solved using a modified version of DFS. We can store the ancestor-descendant relationship of the DFS spanning tree by the order of visit. We also have to store the lowest point of visit from the DFS spanning subtree of each vertex. Then, we can find the critical nodes by comparing the back-edges information from the pair of information stored for each vertex. Root will be considered as a special case.
 
 
 ### Pseudocode (Tarjan)
@@ -11,4 +11,5 @@ Here, one node becomes critical for connectivity, so this is an articulation pro
 Run DFS as usual
 Calculate the lowest point of visit considering tree edges and back edges
 Check the conditions for articulation points
+Take care of root separately
 ```
