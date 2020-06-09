@@ -1,1 +1,3 @@
-_**Powered By Open Source**_
+<p align="center"> 
+<b><i>Powered By Open Source</b></i>
+</p>
